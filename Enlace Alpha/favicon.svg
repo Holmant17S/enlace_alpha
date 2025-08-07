@@ -1,0 +1,30 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 32 32" width="32" height="32">
+  <defs>
+    <linearGradient id="redGradient" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" style="stop-color:#D81E05;stop-opacity:1" />
+      <stop offset="100%" style="stop-color:#B21804;stop-opacity:1" />
+    </linearGradient>
+  </defs>
+  
+  <!-- Logo oficial de ALPHA logistics basado en la imagen oficial -->
+  <g transform="translate(2, 2) scale(0.875)">
+    <!-- Símbolo triangular - tres trazos convergentes más precisos -->
+    <path d="M4 24 L12 4 Q16 0 20 4 L28 24" 
+          fill="url(#redGradient)" 
+          stroke="#D81E05" 
+          stroke-width="0.6"
+          stroke-linejoin="round"/>
+    
+    <path d="M6 24 L14 4 Q18 0 22 4 L30 24" 
+          fill="url(#redGradient)" 
+          stroke="#D81E05" 
+          stroke-width="0.6"
+          stroke-linejoin="round"/>
+    
+    <path d="M8 24 L16 4 Q20 0 24 4 L32 24" 
+          fill="url(#redGradient)" 
+          stroke="#D81E05" 
+          stroke-width="0.6"
+          stroke-linejoin="round"/>
+  </g>
+</svg> 

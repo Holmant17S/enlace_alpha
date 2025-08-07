@@ -1,0 +1,94 @@
+/* -- ESTILO ALPHA LOGISTICS .ORG -- */
+body {
+    font-family: 'Inter', sans-serif;
+}
+
+:root {
+    --brand-red: #D81E05; /* Rojo corporativo de Alpha Logistics */
+}
+
+.currency-up {
+    color: #16a34a; /* green-600 */
+}
+
+.currency-down {
+    color: #dc2626; /* red-600 */
+}
+
+.nav-link {
+    padding: 8px 16px;
+    border-radius: 8px;
+    transition: color 0.3s;
+    cursor: pointer;
+    font-weight: 600;
+    color: #111827; /* gray-900 */
+}
+
+.nav-link.active, .nav-link:hover {
+    color: var(--brand-red);
+}
+
+.content-section {
+    display: none;
+}
+
+.content-section.active {
+    display: block;
+}
+
+.btn-primary {
+    background-color: var(--brand-red);
+    color: white;
+    padding: 12px 24px;
+    border-radius: 8px;
+    font-weight: 600;
+    display: inline-block;
+    transition: background-color 0.3s;
+}
+
+.btn-primary:hover {
+    background-color: #b21804;
+}
+
+.btn-admin {
+    background-color: transparent;
+    color: var(--brand-red);
+    padding: 10px 20px;
+    border-radius: 8px;
+    font-weight: 600;
+    display: inline-flex;
+    align-items: center;
+    transition: all 0.3s;
+    border: 2px solid var(--brand-red);
+}
+
+.btn-admin:hover {
+    background-color: var(--brand-red);
+    color: white;
+}
+
+/* Estilos para las imágenes de ALPHA logistics */
+.logo-img {
+    filter: drop-shadow(0 2px 4px rgba(0, 0, 0, 0.1));
+    transition: transform 0.3s ease;
+}
+
+.logo-img:hover {
+    transform: scale(1.05);
+}
+
+.hero-logo {
+    filter: drop-shadow(0 4px 8px rgba(0, 0, 0, 0.15));
+    animation: fadeInUp 1s ease-out;
+}
+
+@keyframes fadeInUp {
+    from {
+        opacity: 0;
+        transform: translateY(20px);
+    }
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+} 

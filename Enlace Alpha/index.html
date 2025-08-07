@@ -1,0 +1,368 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Concepto Visual - Mi Proyecto WordPress (Estilo AlphaLogistics.org)</title>
+    <link rel="icon" type="image/png" href="img/Icono alpha.png">
+         <script src="https://cdn.tailwindcss.com"></script>
+     <script>
+         tailwind.config = {
+             darkMode: 'class',
+             theme: {
+                 extend: {
+                     colors: {
+                         'brand-red': '#dc2626'
+                     }
+                 }
+             }
+         }
+     </script>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="styles.css">
+</head>
+ <body class="bg-white dark:bg-gray-900 text-gray-800 dark:text-gray-200 transition-colors duration-300">
+
+         <!-- BARRA DE NAVEGACIÓN -->
+     <header class="bg-white dark:bg-gray-800 shadow-md sticky top-0 z-50 transition-colors duration-300">
+        <nav class="container mx-auto px-6 py-4 flex justify-between items-center">
+            <a href="#" class="flex items-center">
+                <img src="img/ALPHA_PRESENTACION_2024-1.png" alt="ALPHA logistics" class="h-12 w-auto logo-img">
+            </a>
+                         <ul class="flex items-center space-x-2">
+                 <li><a onclick="showSection('inicio')" class="nav-link active">Inicio</a></li>
+                 <li><a onclick="showSection('blog')" class="nav-link">Blog</a></li>
+                 <li><button onclick="showTradingModal()" class="nav-link">Mercado de Trading</button></li>
+                 <li>
+                     <button onclick="toggleDarkMode()" class="p-2 rounded-lg hover:bg-gray-100 dark:hover:bg-gray-700 transition-colors">
+                         <svg id="sun-icon" class="w-5 h-5 text-gray-600 dark:text-gray-300 hidden" fill="currentColor" viewBox="0 0 20 20">
+                             <path fill-rule="evenodd" d="M10 2a1 1 0 011 1v1a1 1 0 11-2 0V3a1 1 0 011-1zm4 8a4 4 0 11-8 0 4 4 0 018 0zm-.464 4.95l.707.707a1 1 0 001.414-1.414l-.707-.707a1 1 0 00-1.414 1.414zm2.12-10.607a1 1 0 010 1.414l-.706.707a1 1 0 11-1.414-1.414l.707-.707a1 1 0 011.414 0zM17 11a1 1 0 100-2h-1a1 1 0 100 2h1zm-7 4a1 1 0 011 1v1a1 1 0 11-2 0v-1a1 1 0 011-1zM5.05 6.464A1 1 0 106.465 5.05l-.708-.707a1 1 0 00-1.414 1.414l.707.707zm1.414 8.486l-.707.707a1 1 0 01-1.414-1.414l.707-.707a1 1 0 011.414 1.414zM4 11a1 1 0 100-2H3a1 1 0 000 2h1z" clip-rule="evenodd"></path>
+                         </svg>
+                         <svg id="moon-icon" class="w-5 h-5 text-gray-600 dark:text-gray-300" fill="currentColor" viewBox="0 0 20 20">
+                             <path d="M17.293 13.293A8 8 0 016.707 2.707a8.001 8.001 0 1010.586 10.586z"></path>
+                         </svg>
+                     </button>
+                 </li>
+             </ul>
+        </nav>
+    </header>
+
+    <!-- CONTENIDO PRINCIPAL -->
+    <main class="container mx-auto px-6 py-12">
+
+                 <!-- SECCIÓN DE INICIO -->
+         <section id="inicio" class="content-section active text-center">
+             <div class="mb-8">
+                 <img src="img/ALPHA_PRESENTACION_2024-1.png" alt="ALPHA logistics" class="h-32 w-auto mx-auto mb-6 hero-logo">
+             </div>
+             <p class="text-lg text-gray-600 max-w-2xl mx-auto mb-8">Brindamos procesos logísticos ágiles en el transporte internacional de mercancías con una amplia cobertura global.</p>
+             <div class="mt-8">
+                  <a href="#" class="btn-primary">Los servicios que tenemos para ti</a>
+             </div>
+         </section>
+
+        <!-- SECCIÓN DEL BLOG -->
+        <section id="blog" class="content-section">
+                         <div class="text-center mb-12">
+                 <h1 class="text-4xl font-bold text-gray-900 dark:text-white">Bienvenido al Blog de Alpha Logistic</h1>
+                 <p class="text-lg text-gray-600 dark:text-gray-400 mt-2">Acá te mostraremos el Blog de Alpha Logistic.</p>
+                <!-- Botón para administrador -->
+                <div class="mt-6">
+                    <button onclick="showNewPostModal()" class="btn-admin">
+                        <svg xmlns="http://www.w3.org/2000/svg" class="h-5 w-5 mr-2" viewBox="0 0 20 20" fill="currentColor">
+                            <path fill-rule="evenodd" d="M10 3a1 1 0 011 1v5h5a1 1 0 110 2h-5v5a1 1 0 11-2 0v-5H4a1 1 0 110-2h5V4a1 1 0 011-1z" clip-rule="evenodd" />
+                        </svg>
+                        Subir Nueva Noticia
+                    </button>
+                </div>
+            </div>
+            <div class="grid grid-cols-1 lg:grid-cols-3 gap-8">
+                <!-- COLUMNA PRINCIPAL -->
+                <div class="lg:col-span-2 space-y-6">
+                                         <!-- Noticia 1 -->
+                     <article class="bg-white dark:bg-gray-800 border border-gray-200 dark:border-gray-700 rounded-xl overflow-hidden shadow-lg hover:shadow-xl transition-all duration-300 transform hover:-translate-y-1 group">
+                         <div class="aspect-video bg-gray-200 relative overflow-hidden">
+                             <div class="w-full h-full bg-gradient-to-br from-blue-600 via-blue-700 to-blue-800 flex items-center justify-center relative group-hover:scale-105 transition-transform duration-300">
+                                 <div class="absolute inset-0 bg-black bg-opacity-10"></div>
+                                 <div class="text-center text-white relative z-10">
+                                     <div class="text-6xl mb-2 animate-pulse">🚢</div>
+                                     <div class="text-sm opacity-90 font-medium">Puerto de Carga</div>
+                                 </div>
+                                 <div class="absolute top-4 right-4 bg-green-600 text-white px-2 py-1 rounded-full text-xs font-semibold">
+                                     Destacado
+                                 </div>
+                             </div>
+                         </div>
+                         <div class="p-6">
+                             <div class="flex items-center mb-4">
+                                 <div class="flex items-center text-sm text-gray-600 dark:text-gray-400">
+                                     <svg class="w-4 h-4 text-red-600 mr-2" fill="currentColor" viewBox="0 0 20 20">
+                                         <path fill-rule="evenodd" d="M6 2a1 1 0 00-1 1v1H4a2 2 0 00-2 2v10a2 2 0 002 2h12a2 2 0 002-2V6a2 2 0 00-2-2h-1V3a1 1 0 10-2 0v1H7V3a1 1 0 00-1-1zm0 5a1 1 0 000 2h8a1 1 0 100-2H6z" clip-rule="evenodd"></path>
+                                     </svg>
+                                     <span>diciembre 31, 2024</span>
+                                 </div>
+                                 <div class="ml-auto">
+                                     <span class="bg-blue-100 dark:bg-blue-900 text-blue-800 dark:text-blue-200 text-xs font-medium px-2.5 py-0.5 rounded-full">Logística</span>
+                                 </div>
+                             </div>
+                             <h2 class="text-xl font-bold text-gray-900 dark:text-white mb-3 group-hover:text-red-600 dark:group-hover:text-red-400 transition-colors">Finalizamos 2024 en Alpha</h2>
+                             <p class="text-gray-600 dark:text-gray-300 mb-4 leading-relaxed">Un resumen detallado de los logros y desafíos que enfrentamos durante el año 2024 en el sector logístico internacional...</p>
+                             <button onclick="showArticleModal('noticia1')" class="btn-primary group">
+                                 <span class="group-hover:mr-2 transition-all duration-200">Ver más</span>
+                                 <svg class="w-4 h-4 ml-1 group-hover:translate-x-1 transition-transform" fill="currentColor" viewBox="0 0 20 20">
+                                     <path fill-rule="evenodd" d="M10.293 3.293a1 1 0 011.414 0l6 6a1 1 0 010 1.414l-6 6a1 1 0 01-1.414-1.414L14.586 11H3a1 1 0 110-2h11.586l-4.293-4.293a1 1 0 010-1.414z" clip-rule="evenodd"></path>
+                                 </svg>
+                             </button>
+                         </div>
+                     </article>
+
+                     <!-- Noticia 2 -->
+                     <article class="bg-white dark:bg-gray-800 border border-gray-200 dark:border-gray-700 rounded-xl overflow-hidden shadow-lg hover:shadow-xl transition-all duration-300 transform hover:-translate-y-1 group">
+                         <div class="aspect-video bg-gray-200 relative overflow-hidden">
+                             <div class="w-full h-full bg-gradient-to-br from-red-600 via-red-700 to-red-800 flex items-center justify-center relative group-hover:scale-105 transition-transform duration-300">
+                                 <div class="absolute inset-0 bg-black bg-opacity-20"></div>
+                                 <div class="text-center text-white relative z-10">
+                                     <div class="text-4xl mb-2 font-bold">ALPHA</div>
+                                     <div class="text-lg opacity-90">logistics</div>
+                                     <div class="text-sm mt-2 opacity-75">You first</div>
+                                 </div>
+                                 <div class="absolute top-4 right-4 bg-red-600 text-white px-2 py-1 rounded-full text-xs font-semibold">
+                                     Nuevo
+                                 </div>
+                             </div>
+                         </div>
+                         <div class="p-6">
+                             <div class="flex items-center mb-4">
+                                 <div class="flex items-center text-sm text-gray-600 dark:text-gray-400">
+                                     <svg class="w-4 h-4 text-red-600 mr-2" fill="currentColor" viewBox="0 0 20 20">
+                                         <path fill-rule="evenodd" d="M6 2a1 1 0 00-1 1v1H4a2 2 0 00-2 2v10a2 2 0 002 2h12a2 2 0 002-2V6a2 2 0 00-2-2h-1V3a1 1 0 10-2 0v1H7V3a1 1 0 00-1-1zm0 5a1 1 0 000 2h8a1 1 0 100-2H6z" clip-rule="evenodd"></path>
+                                     </svg>
+                                     <span>noviembre 30, 2024</span>
+                                 </div>
+                                 <div class="ml-auto">
+                                     <span class="bg-red-100 dark:bg-red-900 text-red-800 dark:text-red-200 text-xs font-medium px-2.5 py-0.5 rounded-full">Identidad</span>
+                                 </div>
+                             </div>
+                             <h2 class="text-xl font-bold text-gray-900 dark:text-white mb-3 group-hover:text-red-600 dark:group-hover:text-red-400 transition-colors">REFRESCAMOS NUESTRA IDENTIDAD</h2>
+                             <p class="text-gray-600 dark:text-gray-300 mb-4 leading-relaxed">Presentamos nuestra nueva identidad visual que refleja mejor nuestros valores y compromiso con la excelencia logística...</p>
+                             <button onclick="showArticleModal('noticia2')" class="btn-primary group">
+                                 <span class="group-hover:mr-2 transition-all duration-200">Ver más</span>
+                                 <svg class="w-4 h-4 ml-1 group-hover:translate-x-1 transition-transform" fill="currentColor" viewBox="0 0 20 20">
+                                     <path fill-rule="evenodd" d="M10.293 3.293a1 1 0 011.414 0l6 6a1 1 0 010 1.414l-6 6a1 1 0 01-1.414-1.414L14.586 11H3a1 1 0 110-2h11.586l-4.293-4.293a1 1 0 010-1.414z" clip-rule="evenodd"></path>
+                                 </svg>
+                             </button>
+                         </div>
+                     </article>
+                </div>
+
+                                 <!-- SIDEBAR - ARTÍCULOS RECIENTES -->
+                 <div class="lg:col-span-1">
+                     <div class="bg-white dark:bg-gray-800 border border-gray-200 dark:border-gray-700 rounded-xl p-6 shadow-lg">
+                         <h3 class="text-lg font-bold text-red-600 dark:text-red-400 mb-6 flex items-center">
+                             <svg class="w-5 h-5 mr-2" fill="currentColor" viewBox="0 0 20 20">
+                                 <path fill-rule="evenodd" d="M3 4a1 1 0 011-1h12a1 1 0 110 2H4a1 1 0 01-1-1zm0 4a1 1 0 011-1h12a1 1 0 110 2H4a1 1 0 01-1-1zm0 4a1 1 0 011-1h12a1 1 0 110 2H4a1 1 0 01-1-1zm0 4a1 1 0 011-1h12a1 1 0 110 2H4a1 1 0 01-1-1z" clip-rule="evenodd"></path>
+                             </svg>
+                             Artículos recientes
+                         </h3>
+                         <div class="space-y-4">
+                                                         <!-- Artículo reciente 1 -->
+                             <div class="flex items-start space-x-3 p-3 rounded-lg hover:bg-gray-50 dark:hover:bg-gray-700 transition-colors group">
+                                 <div class="w-16 h-12 bg-gradient-to-br from-blue-600 to-blue-800 rounded-lg flex items-center justify-center shadow-md group-hover:scale-105 transition-transform">
+                                     <div class="text-white text-xs text-center">
+                                         <div class="text-lg">🚢</div>
+                                     </div>
+                                 </div>
+                                 <div class="flex-1 min-w-0">
+                                     <div class="text-xs text-gray-500 dark:text-gray-400">2024-12-31</div>
+                                     <h4 class="text-sm font-semibold text-gray-900 dark:text-white group-hover:text-red-600 dark:group-hover:text-red-400 transition-colors truncate">Finalizamos 2024 en Alpha</h4>
+                                     <div class="mt-1">
+                                         <span class="bg-blue-100 dark:bg-blue-900 text-blue-800 dark:text-blue-200 text-xs px-2 py-0.5 rounded-full">Logística</span>
+                                     </div>
+                                 </div>
+                             </div>
+                             
+                             <!-- Artículo reciente 2 -->
+                             <div class="flex items-start space-x-3 p-3 rounded-lg hover:bg-gray-50 dark:hover:bg-gray-700 transition-colors group">
+                                 <div class="w-16 h-12 bg-gradient-to-br from-red-600 to-red-800 rounded-lg flex items-center justify-center shadow-md group-hover:scale-105 transition-transform">
+                                     <div class="text-white text-xs text-center">
+                                         <div class="text-sm font-bold">ALPHA</div>
+                                         <div class="text-xs opacity-75">logistics</div>
+                                     </div>
+                                 </div>
+                                 <div class="flex-1 min-w-0">
+                                     <div class="text-xs text-gray-500 dark:text-gray-400">2024-11-30</div>
+                                     <h4 class="text-sm font-semibold text-gray-900 dark:text-white group-hover:text-red-600 dark:group-hover:text-red-400 transition-colors truncate">REFRESCAMOS NUESTRA IDENTIDAD</h4>
+                                     <div class="mt-1">
+                                         <span class="bg-red-100 dark:bg-red-900 text-red-800 dark:text-red-200 text-xs px-2 py-0.5 rounded-full">Identidad</span>
+                                     </div>
+                                 </div>
+                             </div>
+                             
+                             <!-- Artículo reciente 3 -->
+                             <div class="flex items-start space-x-3 p-3 rounded-lg hover:bg-gray-50 dark:hover:bg-gray-700 transition-colors group">
+                                 <div class="w-16 h-12 bg-gradient-to-br from-gray-600 to-gray-800 rounded-lg flex items-center justify-center shadow-md group-hover:scale-105 transition-transform">
+                                     <div class="text-white text-xs text-center">
+                                         <div class="text-lg">✈️</div>
+                                     </div>
+                                 </div>
+                                 <div class="flex-1 min-w-0">
+                                     <div class="text-xs text-gray-500 dark:text-gray-400">2024-10-31</div>
+                                     <h4 class="text-sm font-semibold text-gray-900 dark:text-white group-hover:text-red-600 dark:group-hover:text-red-400 transition-colors truncate">PROCESOS INTERNOS EN AEROLINEAS Y PUERTOS</h4>
+                                     <div class="mt-1">
+                                         <span class="bg-gray-100 dark:bg-gray-700 text-gray-800 dark:text-gray-200 text-xs px-2 py-0.5 rounded-full">Aviación</span>
+                                     </div>
+                                 </div>
+                             </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+                 <!-- SECCIÓN DE MERCADO DE DIVISAS -->
+         <section id="mercado" class="content-section">
+             <div class="text-center mb-12">
+                 <h1 class="text-4xl font-bold text-gray-900 dark:text-white">Mercado de Trading de Divisas</h1>
+                 <p class="text-lg text-gray-600 dark:text-gray-400 mt-2">Sigue en vivo las cotizaciones del Dólar y el Euro.</p>
+             </div>
+             <div class="max-w-4xl mx-auto bg-white dark:bg-gray-800 rounded-xl p-6">
+                <div class="grid grid-cols-1 md:grid-cols-2 gap-6">
+                                         <!-- Tarjeta USD/EUR -->
+                     <div class="bg-gray-50 dark:bg-gray-700 border border-gray-200 dark:border-gray-600 p-6 rounded-lg">
+                         <div class="flex justify-between items-center mb-2">
+                             <h3 class="text-2xl font-bold text-gray-900 dark:text-white">USD / EUR</h3>
+                             <span class="text-sm font-semibold text-white px-3 py-1 rounded-full" style="background-color: var(--brand-red);">Principal</span>
+                         </div>
+                         <div class="flex items-end space-x-4">
+                             <p id="price-usdeur" class="text-4xl font-bold text-gray-900 dark:text-white">0.9250</p>
+                             <p id="change-usdeur" class="text-xl font-semibold currency-up">+0.0012 (0.13%)</p>
+                         </div>
+                         <p class="text-sm text-gray-500 dark:text-gray-400 mt-2">Última actualización: <span id="update-time"></span></p>
+                     </div>
+                     <!-- Tarjeta EUR/USD -->
+                     <div class="bg-gray-50 dark:bg-gray-700 border border-gray-200 dark:border-gray-600 p-6 rounded-lg">
+                         <div class="flex justify-between items-center mb-2">
+                             <h3 class="text-2xl font-bold text-gray-900 dark:text-white">EUR / USD</h3>
+                             <span class="text-sm font-semibold bg-gray-200 dark:bg-gray-600 text-gray-800 dark:text-gray-200 px-3 py-1 rounded-full">Inverso</span>
+                         </div>
+                          <div class="flex items-end space-x-4">
+                             <p id="price-eurusd" class="text-4xl font-bold text-gray-900 dark:text-white">1.0811</p>
+                             <p id="change-eurusd" class="text-xl font-semibold currency-down">-0.0013 (0.12%)</p>
+                         </div>
+                         <p class="text-sm text-gray-500 dark:text-gray-400 mt-2">Última actualización: <span id="update-time2"></span></p>
+                     </div>
+                </div>
+                                 <div class="mt-6 text-xs text-gray-500 dark:text-gray-400 text-center">
+                     <p>Descargo de responsabilidad: Los precios mostrados son únicamente con fines ilustrativos y no representan datos de mercado en tiempo real.</p>
+                 </div>
+            </div>
+        </section>
+
+    </main>
+
+         <!-- FOOTER -->
+     <footer class="bg-gray-800 dark:bg-gray-900 mt-12">
+         <div class="container mx-auto px-6 py-8 text-center text-gray-300 dark:text-gray-400">
+             <p>&copy; 2025 ALPHA logistics. Todos los derechos reservados.</p>
+         </div>
+     </footer>
+
+         <!-- MODAL PARA GRÁFICA DE TRADING -->
+     <div id="tradingModal" class="fixed inset-0 bg-black bg-opacity-50 hidden z-50 flex items-center justify-center">
+         <div class="bg-white dark:bg-gray-800 rounded-lg p-6 max-w-4xl w-full mx-4 max-h-[90vh] overflow-y-auto">
+                         <div class="flex justify-between items-center mb-4">
+                 <h2 class="text-2xl font-bold text-gray-900 dark:text-white">Gráfica de Trading en Tiempo Real</h2>
+                 <button onclick="closeTradingModal()" class="text-gray-500 hover:text-gray-700 dark:text-gray-400 dark:hover:text-gray-200 text-2xl">&times;</button>
+             </div>
+            <div class="bg-gray-100 dark:bg-gray-700 p-4 rounded-lg mb-4">
+                <div class="grid grid-cols-1 md:grid-cols-2 gap-4">
+                    <div class="bg-white dark:bg-gray-800 p-4 rounded border dark:border-gray-600">
+                        <h3 class="text-lg font-semibold mb-2 dark:text-white">USD/EUR</h3>
+                        <div class="text-3xl font-bold text-gray-900 dark:text-white" id="modal-price-usdeur">0.9250</div>
+                        <div class="text-sm text-green-600" id="modal-change-usdeur">+0.0012 (0.13%)</div>
+                    </div>
+                    <div class="bg-white dark:bg-gray-800 p-4 rounded border dark:border-gray-600">
+                        <h3 class="text-lg font-semibold mb-2 dark:text-white">EUR/USD</h3>
+                        <div class="text-3xl font-bold text-gray-900 dark:text-white" id="modal-price-eurusd">1.0811</div>
+                        <div class="text-sm text-red-600" id="modal-change-eurusd">-0.0013 (0.12%)</div>
+                    </div>
+                </div>
+            </div>
+            <div class="bg-gray-200 dark:bg-gray-600 h-64 rounded-lg flex items-center justify-center">
+                <p class="text-gray-600 dark:text-gray-400">Gráfica interactiva de precios en tiempo real</p>
+            </div>
+            <div class="mt-4 text-center">
+                <button onclick="closeTradingModal()" class="btn-primary">Cerrar</button>
+            </div>
+        </div>
+    </div>
+
+         <!-- MODAL PARA NUEVA NOTICIA -->
+     <div id="newPostModal" class="fixed inset-0 bg-black bg-opacity-50 hidden z-50 flex items-center justify-center">
+         <div class="bg-white dark:bg-gray-800 rounded-lg p-6 max-w-2xl w-full mx-4 max-h-[90vh] overflow-y-auto">
+             <div class="flex justify-between items-center mb-4">
+                 <h2 class="text-2xl font-bold text-gray-900 dark:text-white">Nueva Noticia</h2>
+                 <button onclick="closeNewPostModal()" class="text-gray-500 hover:text-gray-700 dark:text-gray-400 dark:hover:text-gray-200 text-2xl">&times;</button>
+             </div>
+            <form id="newPostForm" class="space-y-4">
+                <div>
+                    <label class="block text-sm font-medium text-gray-700 dark:text-gray-300 mb-2">Título</label>
+                    <input type="text" id="postTitle" class="w-full p-3 border border-gray-300 dark:border-gray-600 rounded-lg focus:ring-2 focus:ring-red-500 focus:border-transparent bg-white dark:bg-gray-700 text-gray-900 dark:text-white" required>
+                </div>
+                <div>
+                    <label class="block text-sm font-medium text-gray-700 dark:text-gray-300 mb-2">Fecha</label>
+                    <input type="date" id="postDate" class="w-full p-3 border border-gray-300 dark:border-gray-600 rounded-lg focus:ring-2 focus:ring-red-500 focus:border-transparent bg-white dark:bg-gray-700 text-gray-900 dark:text-white" required>
+                </div>
+                <div>
+                    <label class="block text-sm font-medium text-gray-700 dark:text-gray-300 mb-2">Imagen</label>
+                    <input type="file" id="postImage" class="w-full p-3 border border-gray-300 dark:border-gray-600 rounded-lg focus:ring-2 focus:ring-red-500 focus:border-transparent bg-white dark:bg-gray-700 text-gray-900 dark:text-white" accept="image/*">
+                </div>
+                <div>
+                    <label class="block text-sm font-medium text-gray-700 dark:text-gray-300 mb-2">Resumen breve</label>
+                    <textarea id="postSummary" rows="3" class="w-full p-3 border border-gray-300 dark:border-gray-600 rounded-lg focus:ring-2 focus:ring-red-500 focus:border-transparent bg-white dark:bg-gray-700 text-gray-900 dark:text-white" placeholder="Breve descripción que aparecerá en la vista previa..." required></textarea>
+                </div>
+                <div>
+                    <label class="block text-sm font-medium text-gray-700 dark:text-gray-300 mb-2">Contenido completo</label>
+                    <textarea id="postContent" rows="8" class="w-full p-3 border border-gray-300 dark:border-gray-600 rounded-lg focus:ring-2 focus:ring-red-500 focus:border-transparent bg-white dark:bg-gray-700 text-gray-900 dark:text-white" placeholder="Contenido completo del artículo..." required></textarea>
+                </div>
+                <div class="flex justify-end space-x-3">
+                    <button type="button" onclick="closeNewPostModal()" class="px-4 py-2 border border-gray-300 dark:border-gray-600 rounded-lg text-gray-700 dark:text-gray-300 hover:bg-gray-50 dark:hover:bg-gray-700">Cancelar</button>
+                    <button type="submit" class="btn-primary">Publicar Noticia</button>
+                </div>
+            </form>
+        </div>
+    </div>
+
+         <!-- MODAL PARA VER ARTÍCULO COMPLETO -->
+     <div id="articleModal" class="fixed inset-0 bg-black bg-opacity-50 hidden z-50 flex items-center justify-center">
+         <div class="bg-white dark:bg-gray-800 rounded-lg p-6 max-w-4xl w-full mx-4 max-h-[90vh] overflow-y-auto">
+             <div class="flex justify-between items-center mb-4">
+                 <h2 class="text-2xl font-bold text-gray-900 dark:text-white" id="articleModalTitle">Título del Artículo</h2>
+                 <button onclick="closeArticleModal()" class="text-gray-500 hover:text-gray-700 dark:text-gray-400 dark:hover:text-gray-200 text-2xl">&times;</button>
+             </div>
+            <div class="mb-4">
+                <img id="articleModalImage" src="" alt="Imagen del artículo" class="w-full h-64 object-cover rounded-lg dark:bg-gray-700">
+            </div>
+                         <div class="flex items-center mb-4 text-sm text-gray-600 dark:text-gray-400">
+                 <svg class="w-4 h-4 text-red-600 mr-2" fill="currentColor" viewBox="0 0 20 20">
+                     <path fill-rule="evenodd" d="M6 2a1 1 0 00-1 1v1H4a2 2 0 00-2 2v10a2 2 0 002 2h12a2 2 0 002-2V6a2 2 0 00-2-2h-1V3a1 1 0 10-2 0v1H7V3a1 1 0 00-1-1zm0 5a1 1 0 000 2h8a1 1 0 100-2H6z" clip-rule="evenodd"></path>
+                 </svg>
+                 <span id="articleModalDate">Fecha del artículo</span>
+             </div>
+             <div class="prose max-w-none dark:prose-invert">
+                 <div id="articleModalContent" class="text-gray-700 dark:text-gray-300 leading-relaxed">
+                     Contenido del artículo...
+                 </div>
+             </div>
+            <div class="mt-6 text-center">
+                <button onclick="closeArticleModal()" class="btn-primary">Cerrar</button>
+            </div>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+
+</body>
+</html> 
